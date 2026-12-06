@@ -138,10 +138,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <section class="wrap menu" id="bar" aria-labelledby="bar-h">
     <h2 class="sec-title" id="bar-h">Bar menu</h2>
     <p class="sec-sub">Ask your bartender for cocktail and beer prices.</p>
-    <div class="board" id="barboard"></div>
+    <div class="board" id="barboard"></div><p class="note">Prices are subject to change. A 2.5% processing fee is applied to all card payments.</p>
   </section>
 
-  <section class="wrap menu" id="wine" aria-labelledby="wine-h">
+  <section hidden class="wrap menu" id="wine" aria-labelledby="wine-h">
     <h2 class="sec-title" id="wine-h">Wine</h2>
     <p class="sec-sub">Glass 6 oz · Quartino 9 oz</p>
     <div class="wines" id="wines"></div>
@@ -156,7 +156,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       </div>
       <ul>
         <li><b>Bowling</b><span>Open bowling, youth and adult leagues at Sky Lanes.</span></li>
-        <li><b>Full bar</b><span>Cocktails, draft and bottled beer, and wine by the glass or quartino.</span></li>
+        <li><b>Full bar</b><span>Cocktails, draft beer and bottles.</span></li>
         <li><b>Pool</b><span>Pool tables arrive this winter.<span class="soon">Coming soon</span></span></li>
         <li><b>Parties</b><span>Birthdays, team nights and groups. Call to plan food and lanes together.</span></li>
       </ul>
@@ -198,7 +198,7 @@ document.getElementById('board').innerHTML = DATA.food.map(cat).join('');
 document.getElementById('barboard').innerHTML = DATA.bar.map(cat).join('');
 document.getElementById('wines').innerHTML = DATA.wine.map(([t, rows]) => `<table><thead><tr><th scope="col">${esc(t)}</th><th scope="col">Glass</th><th scope="col">Quartino</th></tr></thead><tbody>` +
   rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('') + '</tbody></table>').join('');
-nav.innerHTML = [['appetizers','Appetizers'],['wings','Wings'],['salads','Salads'],['burgers','Burgers'],['crispy-chicken-sandwiches','Chicken'],['pizza-12-inch','Pizza'],['pasta','Pasta'],['entrees','Entrées'],['desserts','Desserts'],['bar','Bar'],['wine','Wine'],['play','Bowl & Play'],['visit','Visit']].map(([i, t]) => `<a href="#${i}">${esc(t)}</a>`).join('');
+nav.innerHTML = [['appetizers','Appetizers'],['wings','Wings'],['salads','Salads'],['burgers','Burgers'],['crispy-chicken-sandwiches','Chicken'],['pizza-12-inch','Pizza'],['pasta','Pasta'],['entrees','Entrées'],['desserts','Desserts'],['bar','Bar'],['play','Bowl & Play'],['visit','Visit']].map(([i, t]) => `<a href="#${i}">${esc(t)}</a>`).join('');
 
 // active nav pill
 const links = [...nav.querySelectorAll('a')];
