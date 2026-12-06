@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sky Lounge Bar &amp; Grill</title>
+<meta name="description" content="Sky Lounge Bar &amp; Grill at Sky Lanes, East Stroudsburg PA. Wings, 12-inch pizza, burgers, pasta and a full bar. Thursday to Sunday, 4:30 to 9:00 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Brand: black ground, white and rust, from the Strike badge. Layout: badge hero, sticky section nav, two-column menu board, visit strip */
+:root{color-scheme:dark;
+  --paper:#000; --raised:#141210; --ink:#fff; --muted:#c9c1ba; --rule:#332e2a;
+  --ember:#e56a33; --on-ember:#fff; --fill:#b94a1a; --mustard:#e56a33; --char:#000; --on-char:#fff; --on-char-muted:#d5cec8;
+  --poster:Anton,Impact,"Arial Narrow",sans-serif; --display:"Barlow Condensed","Arial Narrow",sans-serif; --serif:Barlow,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:16px;padding-right:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+
+/* Hero */
+.hero{background:var(--char);color:var(--on-char);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:center;padding-block:48px}
+.hero .wrap>*{min-width:0}
+.badge{display:block;width:100%;max-width:480px;height:auto;margin:0 auto}
+.eyebrow{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--mustard);margin:0 0 12px}
+h1{font-family:var(--poster);font-weight:400;text-transform:uppercase;font-size:clamp(44px,7.2vw,84px);line-height:1.02;margin:0;letter-spacing:.015em;text-wrap:balance}
+.lede{font-size:clamp(16px,2.2vw,19px);color:var(--on-char-muted);max-width:44ch;margin:18px 0 26px;font-style:italic}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:15px;padding:12px 20px;border-radius:2px;text-decoration:none;border:2px solid var(--fill);background:var(--fill);color:var(--on-ember);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--on-char);border-color:var(--on-char-muted)}
+.btn:hover{filter:brightness(1.08)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:34px;padding:0;list-style:none;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--on-char-muted)}
+.facts li::before{content:"";display:inline-block;width:10px;height:3px;background:var(--mustard);margin-right:8px;vertical-align:middle;transform:skewX(-30deg)}
+
+/* Sticky nav */
+.nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.nav a{flex:none;font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:14px;text-decoration:none;padding:6px 12px;border-radius:999px;color:var(--muted)}
+.nav a:hover,.nav a.on{background:var(--ink);color:var(--paper)}
+
+/* Highlights */
+.hl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-block:44px 8px}
+.hl h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:22px;margin:6px 0 4px}
+.hl p{margin:0;color:var(--muted);font-size:15px}
+.hl .big{font-family:var(--display);font-weight:600;font-size:44px;line-height:1;color:var(--ember);font-variant-numeric:tabular-nums}
+@media (max-width:720px){.hl{grid-template-columns:1fr;gap:22px}}
+
+/* Menu */
+.menu{padding-block:36px 24px}
+.sec-title{font-family:var(--poster);font-weight:400;line-height:1.1;text-transform:uppercase;font-size:clamp(30px,5vw,44px);letter-spacing:.02em;margin:0 0 4px}
+.sec-sub{color:var(--muted);margin:0 0 28px;font-style:italic}
+.board{columns:2;column-gap:56px}
+@media (max-width:760px){.board{columns:1}}
+.cat{break-inside:avoid;margin:0 0 34px}
+.cat h3{font-family:var(--display);font-weight:600;color:var(--ember);text-transform:uppercase;letter-spacing:.08em;font-size:21px;margin:0 0 6px;padding-bottom:6px;background:linear-gradient(var(--ember),var(--ember)) left bottom/32px 3px no-repeat;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.cat h3 .p{color:var(--ink);font-weight:500;letter-spacing:0;font-size:18px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.it:last-child{border-bottom:0}
+.it .n,.it .p{font-family:var(--display);font-weight:500;font-size:18px;line-height:1.3}
+.it .p{font-variant-numeric:tabular-nums;text-align:right}
+.it .d{grid-column:1/-1;color:var(--muted);font-style:italic;font-size:14.5px;line-height:1.45;margin-top:2px}
+.add{font-family:var(--display);font-style:normal;font-weight:500;color:var(--ember);letter-spacing:.02em;white-space:nowrap}
+.note{color:var(--muted);font-size:13.5px}
+
+.cat .d{margin:6px 0 4px;color:var(--muted);font-size:14.5px;line-height:1.5}
+.wines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+.wines table{width:100%;border-collapse:collapse;align-self:start;font-family:var(--display);font-weight:500;font-size:18px}
+.wines th{color:var(--muted);font-weight:500;font-size:15px;text-align:right;padding:6px 0 8px 12px}
+.wines th:first-child{color:var(--ember);font-weight:600;font-size:21px;text-align:left;padding-left:0}
+.wines td{border-top:1px solid var(--rule);padding:10px 0 10px 12px;text-align:right;font-variant-numeric:tabular-nums}
+.wines td:first-child{text-align:left;padding-left:0}
+@media (max-width:760px){.wines{grid-template-columns:minmax(0,1fr)}}
+
+/* Lanes band */
+.lanes{background:var(--raised);border-block:1px solid var(--rule)}
+.lanes .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;padding-block:48px}
+.lanes h2{font-family:var(--poster);font-weight:400;line-height:1.1;text-transform:uppercase;font-size:clamp(28px,4.4vw,40px);line-height:1.02;margin:0 0 12px;text-wrap:balance}
+.lanes ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.lanes li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.lanes li b{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ember);font-size:15px;min-width:92px}
+.soon{display:inline-block;font-family:var(--display);font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--mustard);color:#000;padding:2px 8px;border-radius:2px;margin-left:6px;vertical-align:2px}
+@media (max-width:760px){.lanes .wrap{grid-template-columns:1fr;gap:24px}}
+
+/* Visit */
+.visit{background:var(--raised);border-top:1px solid var(--rule);color:var(--on-char)}
+.visit .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-block:48px}
+.visit h3{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:14px;color:var(--mustard);margin:0 0 8px}
+.visit p{margin:0 0 8px;color:var(--on-char)}
+.visit .m{color:var(--on-char-muted);font-size:14px}
+.phone{font-family:var(--display);font-weight:600;font-size:28px;letter-spacing:.02em;user-select:all;font-variant-numeric:tabular-nums}
+.copy{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:13px;background:transparent;color:var(--on-char);border:1px solid var(--on-char-muted);border-radius:2px;padding:5px 10px;cursor:pointer;margin-top:4px}
+.visit a.lk{color:var(--mustard);font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+@media (max-width:760px){.visit .wrap{grid-template-columns:1fr;gap:26px}}
+@media (max-width:640px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:20px 36px}.badge{order:-1;max-width:330px}}
+footer{padding-block:22px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+   <div>
+    <p class="eyebrow">At Sky Lanes · East Stroudsburg, PA</p>
+    <h1>Sky Lounge Bar &amp; Grill</h1>
+    <p class="lede">Wings, 12-inch pizza, burgers and Italian-American classics, served lane-side with a full bar.</p>
+    <div class="cta">
+      <a class="btn" href="#menu">See the menu</a>
+      <a class="btn ghost" href="#visit">Hours &amp; directions</a>
+    </div>
+    <ul class="facts"><li>Open Thu–Sun, 4:30–9 PM</li><li>Calamari made in house</li><li>7 wing flavors</li><li>Full bar</li><li>Pool tables this winter</li></ul>
+   </div>
+   <svg class="badge" viewBox="10 60 780 680" role="img" aria-label="Sky Lounge Bar &amp; Grill badge with a bowling strike"><g><circle cx="400" cy="400" r="318" fill="none" stroke="#fff" stroke-width="14"/><circle cx="400" cy="400" r="296" fill="none" stroke="#d9602b" stroke-width="5"/><g transform="translate(380 262) rotate(-62) scale(0.42) translate(0 -168)"><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="round"/><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#fff" /><path d="M-28 -116H28L22 -96H-22Z" fill="#d9602b" /><path d="M-21.5 -84H21.5L23 -64H-23Z" fill="#d9602b" /></g><g transform="translate(420 262) rotate(62) scale(0.42) translate(0 -168)"><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="round"/><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#fff" /><path d="M-28 -116H28L22 -96H-22Z" fill="#d9602b" /><path d="M-21.5 -84H21.5L23 -64H-23Z" fill="#d9602b" /></g><g transform="translate(388 262) rotate(-23) scale(0.42) translate(0 -168)"><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="round"/><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#fff" /><path d="M-28 -116H28L22 -96H-22Z" fill="#d9602b" /><path d="M-21.5 -84H21.5L23 -64H-23Z" fill="#d9602b" /></g><g transform="translate(412 262) rotate(23) scale(0.42) translate(0 -168)"><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="round"/><path d="M0 -190C26 -190 38 -168 36 -144C34 -116 20 -102 22 -74C26 -26 54 0 54 66C54 116 42 144 32 168H-32C-42 144 -54 116 -54 66C-54 0 -26 -26 -22 -74C-20 -102 -34 -116 -36 -144C-38 -168 -26 -190 0 -190Z" fill="#fff" /><path d="M-28 -116H28L22 -96H-22Z" fill="#d9602b" /><path d="M-21.5 -84H21.5L23 -64H-23Z" fill="#d9602b" /></g><g transform="translate(400 240) rotate(0) scale(1)"><circle r="68" fill="#000"/><circle r="54" fill="#d9602b"/><circle cx="-6.5" cy="-24.8" r="7.6" fill="#000"/><circle cx="15.1" cy="-20.5" r="7.6" fill="#000"/><circle cx="3.2" cy="-4.3" r="8.6" fill="#000"/></g><path d="M48 306H782L752 494H18Z" fill="#000"/><path d="M64 320H764L736 480H36Z" fill="#d9602b"/><g stroke-linejoin="round" transform="translate(400 400) skewX(-9) translate(-400 -400)"><path d="M136.2 455Q121.4 455 114.8 447.6Q108.3 440.3 108.3 424.2V413.6H129.7V427.1Q129.7 430.9 130.8 433Q131.9 435.1 134.8 435.1Q137.7 435.1 138.8 433.4Q140 431.7 140 427.7Q140 422.8 139 419.4Q138 416.1 135.6 413Q133.2 410 128.9 406L119.2 396.7Q108.3 386.5 108.3 373.3Q108.3 359.5 114.7 352.3Q121.1 345 133.3 345Q148.1 345 154.4 352.9Q160.6 360.9 160.6 377H138.6V369.6Q138.6 367.4 137.4 366.1Q136.1 364.9 134 364.9Q131.4 364.9 130.2 366.3Q129 367.8 129 370.1Q129 372.3 130.2 375Q131.4 377.6 135.1 381L147.5 393Q151.3 396.6 154.4 400.5Q157.5 404.5 159.4 409.7Q161.3 415 161.3 422.5Q161.3 437.7 155.7 446.4Q150.1 455 136.2 455ZM172.9 454V346H194.3V389.3L204.3 346H226L214 395.5L228.6 454H206.2L194.4 401.7V454ZM249.7 454V418.5L232.5 346H253.9L259.9 382.6L265.9 346H287.3L270.1 418.5V454ZM331 454V346H352.6V435.6H374.8V454ZM411.1 455Q398.1 455 391.3 447.2Q384.5 439.3 384.5 424.5V373.2Q384.5 359.4 391.2 352.2Q398 345 411.1 345Q424.2 345 430.9 352.2Q437.7 359.4 437.7 373.2V424.5Q437.7 439.3 430.9 447.2Q424 455 411.1 455ZM411.3 435.1Q416.2 435.1 416.2 425.6V372.9Q416.2 364.9 411.4 364.9Q406 364.9 406 373.1V425.7Q406 430.7 407.2 432.9Q408.5 435.1 411.3 435.1ZM475.8 455Q462.3 455 455.9 447.4Q449.6 439.8 449.6 425.1V346H470.5V424.2Q470.5 426.9 470.8 429.4Q471.2 431.9 472.3 433.5Q473.4 435.1 475.8 435.1Q478.3 435.1 479.4 433.5Q480.5 432 480.8 429.5Q481.1 426.9 481.1 424.2V346H502.1V425.1Q502.1 439.8 495.7 447.4Q489.3 455 475.8 455ZM514.8 454V346H537L546.9 397.7V346H567.8V454H546.7L535.9 400V454ZM604 455Q580.9 455 580.9 421.8V375.3Q580.9 345 607.4 345Q618.3 345 624.2 349.4Q630 353.8 632.2 362.2Q634.4 370.6 634.4 382.7H613.3V373.1Q613.3 369.6 612.3 367.3Q611.4 364.9 608.4 364.9Q604.6 364.9 603.4 367.4Q602.2 369.9 602.2 372.9V425.3Q602.2 429.6 603.4 432.4Q604.5 435.1 607.8 435.1Q611.3 435.1 612.4 432.4Q613.5 429.6 613.5 425.2V409.8H607.8V391.1H634.2V454H625.5L621.8 444.9Q616.2 455 604 455ZM647.1 454V346H690.3V366.9H669.1V387.9H689.4V408.2H669.1V433H691.7V454Z" fill="#fff" stroke="#fff" stroke-width="0"/></g><g stroke-linejoin="round" transform="translate(400 550) skewX(-9) translate(-400 -550)"><path d="M198.8 580V520H215.1Q221.6 520 224.6 523.2Q227.6 526.4 227.6 533.7V536.3Q227.6 540.6 226.1 543.2Q224.5 545.8 221.4 546.6Q225.5 547.6 226.9 551.4Q228.3 555.2 228.3 560.6Q228.3 566.4 227.2 570.8Q226.1 575.2 223.2 577.6Q220.4 580 215.1 580ZM210.5 542.6H213Q214.7 542.6 215.1 541.3Q215.6 540 215.6 538.2V532.2Q215.6 529.3 213.1 529.3H210.5ZM211.7 569.4Q216.4 569.4 216.4 565V557.5Q216.4 554.9 215.6 553.5Q214.9 552 212.8 552H210.5V569.4Q211.3 569.4 211.7 569.4ZM240.4 580 246.2 520H266.5L272.2 580H260.8L260 570.3H252.8L252 580ZM253.6 560.7H259.1L256.4 530.2H255.9ZM285.7 580V520H304.1Q308.7 520 311 522.1Q313.4 524.2 314.2 528Q315 531.7 315 536.8Q315 541.7 313.7 544.6Q312.5 547.6 309 548.7Q311.9 549.3 313 551.5Q314.2 553.8 314.2 557.3V580H302.3V556.5Q302.3 553.9 301.3 553.3Q300.2 552.6 297.8 552.6V580ZM297.9 542.2H300.8Q303.2 542.2 303.2 536.8Q303.2 533.3 302.7 532.2Q302.2 531.1 300.7 531.1H297.9ZM365.3 580.7Q359.7 580.7 356.6 576.4Q353.4 572.1 353.4 564.5Q353.4 559 354.3 555.5Q355.3 551.9 357.1 549.5Q358.8 547.1 361 545.3L360.8 544.6Q359.3 541.1 358.3 537.9Q357.2 534.7 357.2 531.2Q357.2 527.8 358.7 525.1Q360.1 522.5 362.7 521Q365.3 519.5 368.7 519.5Q372.1 519.5 374.8 520.9Q377.5 522.4 379.2 525.2Q380.8 528.1 380.8 532.6Q380.8 537.4 379 540.6Q377.2 543.9 373.7 546.9L376.9 555.1Q378.9 550 382.7 547.2L387.5 554.6Q383.5 557.8 380.9 565L386.9 580H375.3L373.9 576.8Q372.6 578.4 370.4 579.6Q368.1 580.7 365.3 580.7ZM367.9 530.2Q367.9 531.1 368.3 532.8Q368.8 534.5 370.4 538.8Q371.1 538.1 371.6 536.6Q372.1 535.1 372.1 532.6Q372.1 530 371.5 528.9Q370.8 527.8 369.8 527.8Q368.8 527.8 368.4 528.6Q367.9 529.3 367.9 530.2ZM363.8 565.9Q363.8 572 367.2 572Q368.6 572 369.5 570.9Q370.4 569.9 370.7 568.8L364.9 554.8Q363.8 557.2 363.8 563.2ZM439.4 580.5Q426.6 580.5 426.6 562.1V536.3Q426.6 519.5 441.3 519.5Q447.4 519.5 450.6 521.9Q453.9 524.3 455.1 529Q456.3 533.7 456.3 540.4H444.6V535.1Q444.6 533.1 444.1 531.8Q443.5 530.5 441.9 530.5Q439.8 530.5 439.1 531.9Q438.4 533.3 438.4 535V564Q438.4 566.5 439.1 568Q439.7 569.5 441.5 569.5Q443.5 569.5 444.1 568Q444.7 566.5 444.7 564V555.4H441.5V545.1H456.2V580H451.4L449.3 575Q446.2 580.5 439.4 580.5ZM470.7 580V520H489.1Q493.7 520 496 522.1Q498.4 524.2 499.2 528Q500 531.7 500 536.8Q500 541.7 498.8 544.6Q497.5 547.6 494.1 548.7Q496.9 549.3 498 551.5Q499.2 553.8 499.2 557.3V580H487.4V556.5Q487.4 553.9 486.3 553.3Q485.2 552.6 482.8 552.6V580ZM482.9 542.2H485.8Q488.3 542.2 488.3 536.8Q488.3 533.3 487.7 532.2Q487.2 531.1 485.7 531.1H482.9ZM513.2 580V520H524.8V580ZM539.3 580V520H551.3V569.8H563.7V580ZM576.8 580V520H588.8V569.8H601.2V580Z" fill="#fff" stroke="#fff" stroke-width="0"/></g><rect x="330" y="614" width="140" height="8" rx="0" fill="#d9602b"/><rect x="358" y="634" width="84" height="8" rx="0" fill="#d9602b"/></g></svg>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Menu sections"><div class="wrap" id="navlinks"></div></nav>
+
+<main>
+  <section class="wrap hl" aria-label="Highlights">
+    <div><div class="big">12″</div><h3>Pizza for the lane</h3><p>Plain, pepperoni, onion &amp; peppers, or Margherita with fresh mozzarella and basil.</p></div>
+    <div><div class="big">7</div><h3>Ways to do wings</h3><p>Honey garlic, buffalo, BBQ or garlic butter sauce. Ranch, dill pickle or Old Bay dry rub.</p></div>
+    <div><div class="big">7</div><h3>Beers on tap</h3><p>Yuengling, Miller Lite, Coors Light, Blue Moon, Broken Heels Hazy IPA, Peroni and a seasonal or local pour.</p></div>
+  </section>
+
+  <section class="wrap menu" id="menu" aria-labelledby="menu-h">
+    <h2 class="sec-title" id="menu-h">Menu</h2>
+    <p class="sec-sub">Prices in dollars.</p>
+    <div class="board" id="board"></div>
+    <p class="note">Please tell your server about any food allergies. Consuming raw or undercooked meats may increase your risk of foodborne illness.</p>
+  </section>
+
+  <section class="wrap menu" id="bar" aria-labelledby="bar-h">
+    <h2 class="sec-title" id="bar-h">Bar menu</h2>
+    <p class="sec-sub">Ask your bartender for cocktail and beer prices.</p>
+    <div class="board" id="barboard"></div>
+  </section>
+
+  <section class="wrap menu" id="wine" aria-labelledby="wine-h">
+    <h2 class="sec-title" id="wine-h">Wine</h2>
+    <p class="sec-sub">Glass 6 oz · Quartino 9 oz</p>
+    <div class="wines" id="wines"></div>
+    <p class="note">Prices are subject to change. A 2.5% processing fee is applied to all card payments.</p>
+  </section>
+
+  <section class="lanes" id="play" aria-labelledby="play-h">
+    <div class="wrap">
+      <div>
+        <h2 id="play-h">Bowl, eat and stay a while</h2>
+        <p>Sky Lounge Bar &amp; Grill sits inside Sky Lanes, so dinner and a few frames happen in the same night. Order from the lounge, then take it lane-side.</p>
+      </div>
+      <ul>
+        <li><b>Bowling</b><span>Open bowling, youth and adult leagues at Sky Lanes.</span></li>
+        <li><b>Full bar</b><span>Cocktails, draft and bottled beer, and wine by the glass or quartino.</span></li>
+        <li><b>Pool</b><span>Pool tables arrive this winter.<span class="soon">Coming soon</span></span></li>
+        <li><b>Parties</b><span>Birthdays, team nights and groups. Call to plan food and lanes together.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div>
+        <h3 id="visit-h">Find us</h3>
+        <p>208 Skyline Dr<br>East Stroudsburg, PA 18301</p>
+        <p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=208+Skyline+Dr+East+Stroudsburg+PA+18301" target="_blank" rel="noopener">Get directions</a></p>
+      </div>
+      <div>
+        <h3>Call to order</h3>
+        <a class="phone" id="phone" href="tel:+15704214460" style="display:block;text-decoration:none">570-421-4460</a>
+        <button class="copy" id="copyBtn" type="button">Copy number</button>
+        <p class="m" id="copyMsg" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Thursday to Sunday<br>4:30 PM to 9:00 PM</p>
+        <p class="m">Closed Monday to Wednesday.</p>
+        <p><a class="lk" href="https://www.instagram.com/skyloungebar_grill/" target="_blank" rel="noopener">Follow @skyloungebar_grill</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© Sky Lounge Bar &amp; Grill · ES Food and Sports</span><span>208 Skyline Dr, East Stroudsburg, PA</span></div></footer>
+
+<script>
+const DATA = {"food": [["Appetizers", "", [["Loaded Nachos", "12", "Cheese, lettuce, pico de gallo, chili"], ["Mozzarella in Carrozza", "11", "Mozzarella sticks with marinara"], ["Tomato Basil Bruschetta", "12", "Toasted bread, diced tomato, fresh basil, garlic, olive oil"], ["Calamari", "15", "Fresh, made in house; lightly dusted with flour and black pepper, with marinara"], ["Jalapeño Poppers", "10", "Filled with cream cheese"], ["Chicken Fingers (3)", "10", "Ranch, BBQ or honey mustard"], ["Onion Rings", "7", "Beer battered, with ranch"], ["Shrimp Scampi (5)", "15", "Shrimp in garlic white wine butter"]]], ["Wings", "Sauce: Honey Garlic, Buffalo, BBQ, Garlic Butter. Dry rub: Ranch, Dill Pickle, Old Bay", [["6 Wings", "11", ""], ["10 Wings", "15", ""]]], ["Salads", "Add chicken +4 · Add shrimp +6", [["Caesar Salad", "10", "Romaine, croutons, shaved Parmesan"], ["Garden Salad", "10", "Greens, tomato, cucumber, carrot"]]], ["Burgers", "", [["Cheeseburger", "12", "8 oz burger, American cheese, lettuce, tomato, pickle"], ["Bacon Cheddar Burger", "13", "8 oz burger, bacon, cheddar, lettuce, tomato, pickle"]]], ["Crispy Chicken Sandwiches", "", [["Original", "12", "Lettuce, tomato, pickle"], ["Chicken Parm", "13", "Garlic bun, mozzarella, marinara"], ["Hot Chicken", "13", "Hot sauce, jalapeño, cheddar & blue cheese"]]], ["French Fries", "", [["Basket", "5", "Lightly Seasoned, Old Bay, Garlic Butter, Ranch, Dill Pickle"]]], ["Pizza (12-inch)", "", [["Plain", "12", "Marinara, mozzarella"], ["Pepperoni", "15", "Marinara, mozzarella, pepperoni"], ["Onion & Peppers", "15", "Marinara, mozzarella, onions, peppers"], ["Margherita", "15", "Marinara, fresh mozzarella, basil"]]], ["Pasta", "", [["Penne alla Vodka", "14", "Plum tomato, Parmesan cream; add chicken +4"], ["Linguine & Meatballs", "18", "Marinara, house meatballs"]]], ["Entrées", "", [["Chicken Parmigiana", "22", "Cutlet, marinara, mozzarella, side of linguine"], ["Chicken Marsala", "22", "Mushroom wine demi-glace"], ["Top Sirloin", "26", "Served with rice and veggies"], ["Atlantic Salmon", "26", "Served with rice and veggies"], ["Shrimp Scampi", "26", "Served with rice and veggies"]]], ["Desserts", "", [["Chocolate Thunder", "7", ""], ["Tiramisu", "7", ""], ["Caramel Vanilla Cream", "7", ""]]], ["Fountain Soda", "Coke, Diet Coke, Mt. Dew, Ginger Ale, Sprite, Shirley Temple, Raspberry Iced Tea", [["Single", "3", ""], ["Pitcher", "9", ""]]]], "bar": [["Cocktails", "", [["Margarita", "", "Blanco tequila, Cointreau, fresh lime; classic or pomegranate"], ["Espresso Martini", "", "Tito's, Kahlúa, cold brew, splash of Baileys"], ["Old Fashioned", "", "Bourbon, sugar, bitters"], ["Martini", "", "Tito's, Olives"], ["Cosmopolitan", "", "Absolut Citron, Cointreau, fresh lime, cranberry"], ["Lemon Drop", "", "Absolut Citron, fresh lemon, simple syrup, sugar rim"], ["Mountain Mule", "", "Tito's, fresh lime, ginger beer"], ["Peach Bellini Fizz", "", "Peach schnapps, peach juice, sparkling wine"], ["Aperol Spritz", "", "Aperol, sparkling wine, soda"], ["Sangria", "", "Red or white, by the glass or carafe"]]], ["On Tap", "", [["Yuengling Lager", "", ""], ["Miller Lite", "", ""], ["Coors Light", "", ""], ["Blue Moon", "", ""], ["Broken Heels Hazy IPA", "", ""], ["Peroni", "", ""], ["Seasonal / Local", "", "Ask your server what's pouring"]]], ["Bottles", "Bud Light · Michelob Ultra · Corona · Heineken · Guinness · Lagunitas IPA · Angry Orchard · Twisted Tea · White Claw", []], ["Beverages", "", [["Coffee", "3", ""], ["Red Bull", "5", ""], ["Soda (free refills)", "3", ""]]]], "wine": [["Red", [["Merlot, Raywood", "9", "12"], ["Malbec, Bodini", "10", "14"], ["Cabernet, The Crusher", "10", "14"], ["Chianti, Badia al Colle", "10", "14"], ["Pinot Noir, Crusher", "9", "12"], ["House Cabernet", "8", "10"], ["House Merlot", "8", "10"]]], ["White, rosé & sparkling", [["Chardonnay, Kendall Jackson", "10", "15"], ["Sauvignon Blanc, Terranoble", "9", "12"], ["Rosé, Les Dauphins", "10", "14"], ["Korbel Brut, split", "9", "–"], ["House Chardonnay", "8", "10"], ["House Pinot Grigio", "8", "10"], ["House White Zinfandel", "8", "10"]]]]};
+const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nav = document.getElementById('navlinks');
+const cat = ([title, note, items]) => `<div class="cat" id="${slug(title)}"><h3><span>${esc(title)}</span></h3>${note ? `<p class="d">${esc(note)}</p>` : ''}` +
+  items.map(([n, p, d]) => `<div class="it"><span class="n">${esc(n)}</span><span class="p">${esc(p)}</span>${d ? `<span class="d">${esc(d)}</span>` : ''}</div>`).join('') + '</div>';
+document.getElementById('board').innerHTML = DATA.food.map(cat).join('');
+document.getElementById('barboard').innerHTML = DATA.bar.map(cat).join('');
+document.getElementById('wines').innerHTML = DATA.wine.map(([t, rows]) => `<table><thead><tr><th scope="col">${esc(t)}</th><th scope="col">Glass</th><th scope="col">Quartino</th></tr></thead><tbody>` +
+  rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('') + '</tbody></table>').join('');
+nav.innerHTML = [['appetizers','Appetizers'],['wings','Wings'],['salads','Salads'],['burgers','Burgers'],['crispy-chicken-sandwiches','Chicken'],['pizza-12-inch','Pizza'],['pasta','Pasta'],['entrees','Entrées'],['desserts','Desserts'],['bar','Bar'],['wine','Wine'],['play','Bowl & Play'],['visit','Visit']].map(([i, t]) => `<a href="#${i}">${esc(t)}</a>`).join('');
+
+// active nav pill
+const links = [...nav.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id)); }
+}), { rootMargin: '-80px 0px -70% 0px' });
+links.forEach(l => { const t = document.querySelector(l.getAttribute('href')); if (t) io.observe(t); });
+
+// copy phone
+document.getElementById('copyBtn').addEventListener('click', () => {
+  const msg = document.getElementById('copyMsg'), num = document.getElementById('phone').textContent;
+  navigator.clipboard.writeText(num).then(() => { msg.textContent = 'Number copied.'; })
+    .catch(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('phone')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); msg.textContent = 'Number selected. Copy it with your keyboard.'; });
+});
+</script>
+
+</body></html>
